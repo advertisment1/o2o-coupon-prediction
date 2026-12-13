@@ -1,0 +1,8 @@
+offline_train.csv/
+online_train.csv/
+offline_test.csv/
+*.csv
+*.zip
+.ipynb_checkpoints/
+__pycache__/
+.venv/
